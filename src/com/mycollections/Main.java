@@ -1,5 +1,5 @@
 /**
- *  Java program to store the numbers in Vector collection.
+ *  Java program to store the numbers in Vector collection and print them natural and sorted order ways.
  */
 
 package com.mycollections;
@@ -34,7 +34,8 @@ public class Main {
         numbers.add(8);
 
         // Display sorted.
-        numbers.stream().sorted().forEach(System.out::print); // Output: 012345678
+        numbers.stream().sorted().forEach((num) -> System.out.print(num.toString().concat(" "))); 
+                                                                            // Output: 0 1 2 3 4 5 6 7 8 
 
         // Clear.
         numbers.clear();
